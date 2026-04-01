@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Montaga&display=swap');
+
+header{
+    display: flex;
+    justify-content: center;
+    font-weight: 400;
+    font-size: 22px;
+    margin-top: 30px;
+    color: #2B1105;
+}
+ul{
+    display: flex;
+    text-align: justify;
+    gap: 100px;
+    list-style: none;
+}
+.img1{
+    display: flex;
+    justify-content: center;
+}
+.img2{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.img3{
+    width: 1,121px;
+    height: 70.0rem;
+
+}
+.div1{
+    display: flex;
+    align-items: center;
+
+}
